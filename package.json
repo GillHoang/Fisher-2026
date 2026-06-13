@@ -1,0 +1,30 @@
+{
+	"name": "fisher-2026",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"start": "node dist/index.js",
+		"build": "tsc",
+		"dev": "npm run build && npm run start",
+		"format": "prettier --write ."
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"type": "commonjs",
+	"devDependencies": {
+		"@sapphire/eslint-config": "^5.0.6",
+		"@sapphire/prettier-config": "^2.0.0",
+		"@types/node": "^25.9.3"
+	},
+	"dependencies": {
+		"debug": "^4.4.3",
+		"discord.js-selfbot-v13": "github:aiko-chan-ai/discord.js-selfbot-v13",
+		"dotenv": "^17.4.2"
+	},
+	"prettier": "@sapphire/prettier-config",
+	"eslintConfig": {
+		"extends": "@sapphire"
+	}
+}

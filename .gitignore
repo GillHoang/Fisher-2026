@@ -1,22 +1,17 @@
 # Dependencies
 node_modules/
-.pnp
-.pnp.js
 
 # Build output
 dist/
-
-# Logs
-logs/
-
-# Data storage
-data/
-*.json.bak
 
 # Environment
 .env
 .env.local
 .env.*.local
+
+# Data & Logs
+data/
+logs/
 
 # OS
 .DS_Store

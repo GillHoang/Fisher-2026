@@ -1,9 +1,6 @@
-import { Client } from 'discord.js-selfbot-v13';
 import 'dotenv/config';
-import { Fisher } from './Fisher';
+import { Bot } from './Bot';
 
-const client = new Client();
+const bot = new Bot();
 
-const fisher = new Fisher(client);
-
-void fisher.start();
+void bot.start();
